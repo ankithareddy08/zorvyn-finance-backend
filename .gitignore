@@ -1,0 +1,11 @@
+# Environments
+venv/
+env/
+__pycache__/
+
+# Databases
+*.db
+finance.db
+
+# OS generated files
+.DS_Store
